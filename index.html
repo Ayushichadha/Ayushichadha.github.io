@@ -18,7 +18,7 @@ description: Researcher and engineer working on reasoning and agentic systems, l
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Ayushi Chadha">
   <meta name="twitter:description" content="Research on latent reasoning, hierarchical control, and adaptive computation.">
-  <link rel="stylesheet" href="{{ '/assets/portfolio.css' | relative_url }}?v=20261016j">
+  <link rel="stylesheet" href="{{ '/assets/portfolio.css' | relative_url }}?v=20261203">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -101,6 +101,34 @@ description: Researcher and engineer working on reasoning and agentic systems, l
           </figure>
         </div>
         <p class="entry-links"><a href="https://arxiv.org/abs/2609.00874">Paper</a><span>Code to be released</span></p>
+      </article>
+      <article class="entry research-entry" id="astrax">
+        <h3>AstraX: Evaluating Adaptive Metacontrol in Mathematical Search</h3>
+        <p class="meta"><strong>Research project · 2026</strong></p>
+        <div class="research-summary">
+          <div class="research-copy">
+            <p>AstraX asks when a search controller should change course under a fixed evaluation budget. It studies two AlphaEvolve problem families: packing 26 or 32 circles of varying radii into a unit square, and minimizing the first-autoconvolution objective for a 64-coefficient vector.</p>
+            <p>A moderate fixed revision schedule improved circle packing at two budgets. Learned controllers showed no reliable advantage over strong fixed policies, and paired checkpoints showed little room to improve on a time-based resume-or-reset rule.</p>
+          </div>
+          <figure class="research-figure">
+            <a href="{{ '/assets/images/astrax-testbeds.webp' | relative_url }}"><img src="{{ '/assets/images/astrax-testbeds.webp' | relative_url }}" width="1276" height="443" alt="AstraX testbeds showing 26- and 32-circle constructions alongside the coefficients of the first-autoconvolution task" loading="lazy"></a>
+            <figcaption>From the AstraX paper: saved circle packings and the 64-coefficient first-autoconvolution testbed.</figcaption>
+          </figure>
+        </div>
+        <p class="entry-links"><a href="https://github.com/Ayushichadha/astrax/blob/main/papers/metacontrol/MANUSCRIPT.md">Working manuscript</a><a href="https://github.com/Ayushichadha/astrax">Code and experiments</a></p>
+        <div class="benchmark-references">
+          <h4>AlphaEvolve benchmark references</h4>
+          <div class="benchmark-figures">
+            <figure class="research-figure">
+              <a href="{{ '/assets/images/alphaevolve-circle-packing.webp' | relative_url }}"><img src="{{ '/assets/images/alphaevolve-circle-packing.webp' | relative_url }}" width="568" height="280" alt="AlphaEvolve reference packings of 26 and 32 varying-radius circles in unit squares" loading="lazy"></a>
+              <figcaption><a href="https://arxiv.org/pdf/2511.02864#page=49">Circle packing (Problem 6.36)</a>. Cropped to the 26- and 32-circle examples by Novikov et al., reproduced in Georgiev et al.</figcaption>
+            </figure>
+            <figure class="research-figure">
+              <a href="{{ '/assets/images/alphaevolve-autoconvolution.webp' | relative_url }}"><img src="{{ '/assets/images/alphaevolve-autoconvolution.webp' | relative_url }}" width="903" height="276" alt="AlphaEvolve reference step function alongside its first autoconvolution" loading="lazy"></a>
+              <figcaption><a href="https://arxiv.org/pdf/2511.02864#page=15">First autoconvolution (Problem 6.2)</a>. Step function and its autoconvolution, cropped from Georgiev et al. (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</figcaption>
+            </figure>
+          </div>
+        </div>
       </article>
       <hr class="section-end">
       <p class="closing-line"><em>Together, these projects study a broader problem in reasoning systems: <strong>how computation should be structured over time, when internal intent should change, and how to tell whether learned control over those decisions is genuinely useful.</strong></em></p>
